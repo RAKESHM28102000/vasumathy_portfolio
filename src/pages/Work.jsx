@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { FaFileInvoiceDollar, FaChartLine, FaTimes } from "react-icons/fa";
+import { FaFileInvoiceDollar, FaChartLine, FaTimes, FaExternalLinkAlt } from "react-icons/fa";
 
 export default function Work() {
   const [selectedImage, setSelectedImage] = useState(null);
@@ -23,17 +23,11 @@ export default function Work() {
         <div className="space-y-16">
 
           {/* AUDIT INTERNSHIP */}
-          <div
-            data-aos="fade-up"
-            className="grid md:grid-cols-2 gap-10 items-center"
-          >
-            {/* CONTENT */}
+          <div data-aos="fade-up" className="grid md:grid-cols-2 gap-10 items-center">
             <div>
               <div className="flex items-center gap-4 mb-4">
                 <FaFileInvoiceDollar className="text-accent1 text-3xl" />
-                <h2 className="text-2xl font-semibold text-white">
-                  Audit Intern
-                </h2>
+                <h2 className="text-2xl font-semibold text-white">Audit Intern</h2>
               </div>
 
               <p className="text-gray-400 mb-2">
@@ -51,11 +45,8 @@ export default function Work() {
               </ul>
             </div>
 
-            {/* CERTIFICATE */}
             <div
-              onClick={() =>
-                setSelectedImage("/images/certificates/internship-1.jpeg")
-              }
+              onClick={() => setSelectedImage("/images/certificates/internship-1.jpeg")}
               className="cursor-pointer bg-[#1E1E1E] rounded-xl overflow-hidden shadow-lg border border-white/10 hover:border-accent1 transition"
             >
               <img
@@ -72,15 +63,9 @@ export default function Work() {
           </div>
 
           {/* FINANCIAL ANALYST INTERNSHIP */}
-          <div
-            data-aos="fade-up"
-            className="grid md:grid-cols-2 gap-10 items-center"
-          >
-            {/* CERTIFICATE */}
+          <div data-aos="fade-up" className="grid md:grid-cols-2 gap-10 items-center">
             <div
-              onClick={() =>
-                setSelectedImage("/images/certificates/internship-2.png")
-              }
+              onClick={() => setSelectedImage("/images/certificates/internship-2.png")}
               className="cursor-pointer bg-[#1E1E1E] rounded-xl overflow-hidden shadow-lg border border-white/10 hover:border-accent1 transition"
             >
               <img
@@ -95,7 +80,6 @@ export default function Work() {
               </div>
             </div>
 
-            {/* CONTENT */}
             <div>
               <div className="flex items-center gap-4 mb-4">
                 <FaChartLine className="text-accent1 text-3xl" />
@@ -120,6 +104,25 @@ export default function Work() {
             </div>
           </div>
         </div>
+
+        {/* 🔥 VIEW INTERNSHIP WORK BUTTON */}
+        <div data-aos="fade-up" className="mt-24 text-center">
+          <a
+            href="https://1drv.ms/f/c/25021601ad72f74e/IgDUHEa06GPxTL0S0qSIlhxKAWyJwo5XFxUWq3Cc1l_R0cY?e=dsBE1Y"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-3 px-8 py-4 rounded-xl
+                       border-2 border-accent1 text-accent1 font-semibold
+                       hover:bg-accent1 hover:text-primary
+                       transform hover:scale-105
+                       shadow-lg hover:shadow-accent1/40
+                       transition-all duration-300"
+          >
+            <FaExternalLinkAlt />
+            View Internship Works
+          </a>
+        </div>
+
       </div>
 
       {/* FULLSCREEN IMAGE MODAL */}
@@ -128,7 +131,6 @@ export default function Work() {
           className="fixed inset-0 z-50 bg-black/90 flex items-center justify-center p-4"
           onClick={() => setSelectedImage(null)}
         >
-          {/* CLOSE BUTTON */}
           <button
             className="absolute top-6 right-6 text-white text-3xl hover:text-accent1 transition"
             onClick={() => setSelectedImage(null)}
@@ -136,7 +138,6 @@ export default function Work() {
             <FaTimes />
           </button>
 
-          {/* IMAGE */}
           <img
             src={selectedImage}
             alt="Internship Certificate Full View"

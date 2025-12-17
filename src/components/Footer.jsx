@@ -52,7 +52,7 @@ export default function Footer() {
 
           <div className="flex gap-4 mb-6 text-2xl">
             <a
-              href="https://www.linkedin.com/in/vasumat-hy-m-7676ab28a"
+              href="https://www.linkedin.com/in/vasumathy-m-7676ab28a/"
               target="_blank"
               rel="noreferrer"
               className="hover:text-accent1 transition"
@@ -61,7 +61,7 @@ export default function Footer() {
             </a>
 
             <a
-              href="https://inspireloop.tech"
+              href="https://www.linkedin.com/in/vasumathy-m-7676ab28a/"
               target="_blank"
               rel="noreferrer"
               className="hover:text-accent1 transition"
@@ -76,9 +76,9 @@ export default function Footer() {
               href="https://inspireloop.onrender.com"
               target="_blank"
               rel="noreferrer"
-              className="text-accent1 font-semibold hover:underline"
+              className="text-accent1 font-semibold underline hover:underline"
             >
-              Rakesh – InspireLoop Tech
+              "Rakesh InspireLoop Tech"
             </a>
           </p>
         </div>

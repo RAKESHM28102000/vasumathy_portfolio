@@ -37,6 +37,7 @@ const App = () => {
 
           {/* Optional: redirect unknown routes to Home */}
           <Route path="*" element={<Navigate to="/" />} />
+    
         </Routes>
       </main>
 
