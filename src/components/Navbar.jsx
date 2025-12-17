@@ -11,7 +11,7 @@ export default function Navbar() {
       : "hover:text-accent1 transition";
 
   return (
-    <nav className="bg-primary text-white fixed w-full z-50 shadow-md">
+    <nav className="bg-white/10 backdrop-blur-md p-6 text-white fixed w-full z-50 shadow-md">
       <div className="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
         {/* Logo */}
         <h1 className="text-xl font-bold">Vasumathy M</h1>
@@ -39,7 +39,7 @@ export default function Navbar() {
         className={`md:hidden bg-primary overflow-hidden transition-all duration-500 ease-in-out
         ${open ? "max-h-96 opacity-100" : "max-h-0 opacity-0"}`}
       >
-        <div className="flex flex-col items-center space-y-4 py-6">
+        <div className="flex flex-col items-center space-y-4 py-6 bg-white/10 backdrop-blur-md rounded-xl p-6 text-black">
           <NavLink onClick={() => setOpen(false)} to="/" className={navLinkStyle}>
             Home
           </NavLink>

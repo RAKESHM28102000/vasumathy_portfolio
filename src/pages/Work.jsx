@@ -1,6 +1,9 @@
-import { FaBriefcase, FaFileInvoiceDollar, FaChartLine } from "react-icons/fa";
+import { useState } from "react";
+import { FaFileInvoiceDollar, FaChartLine, FaTimes } from "react-icons/fa";
 
 export default function Work() {
+  const [selectedImage, setSelectedImage] = useState(null);
+
   return (
     <section className="pt-24 min-h-screen bg-[#121212] text-[#E0E0E0]">
       <div className="max-w-7xl mx-auto px-6">
@@ -49,9 +52,14 @@ export default function Work() {
             </div>
 
             {/* CERTIFICATE */}
-            <div className="bg-[#1E1E1E] rounded-xl overflow-hidden shadow-lg border border-white/10">
+            <div
+              onClick={() =>
+                setSelectedImage("/images/certificates/internship-1.jpeg")
+              }
+              className="cursor-pointer bg-[#1E1E1E] rounded-xl overflow-hidden shadow-lg border border-white/10 hover:border-accent1 transition"
+            >
               <img
-                src="/cert-audit-internship.jpg"
+                src="/images/certificates/internship-1.jpeg"
                 alt="Audit Internship Certificate"
                 className="w-full h-64 object-cover"
               />
@@ -66,12 +74,17 @@ export default function Work() {
           {/* FINANCIAL ANALYST INTERNSHIP */}
           <div
             data-aos="fade-up"
-            className="grid md:grid-cols-2 gap-10 items-center md:flex-row-reverse"
+            className="grid md:grid-cols-2 gap-10 items-center"
           >
             {/* CERTIFICATE */}
-            <div className="bg-[#1E1E1E] rounded-xl overflow-hidden shadow-lg border border-white/10">
+            <div
+              onClick={() =>
+                setSelectedImage("/images/certificates/internship-2.png")
+              }
+              className="cursor-pointer bg-[#1E1E1E] rounded-xl overflow-hidden shadow-lg border border-white/10 hover:border-accent1 transition"
+            >
               <img
-                src="/cert-financial-analyst-internship.jpg"
+                src="/images/certificates/internship-2.png"
                 alt="Financial Analyst Internship Certificate"
                 className="w-full h-64 object-cover"
               />
@@ -106,10 +119,32 @@ export default function Work() {
               </ul>
             </div>
           </div>
-
         </div>
-
       </div>
+
+      {/* FULLSCREEN IMAGE MODAL */}
+      {selectedImage && (
+        <div
+          className="fixed inset-0 z-50 bg-black/90 flex items-center justify-center p-4"
+          onClick={() => setSelectedImage(null)}
+        >
+          {/* CLOSE BUTTON */}
+          <button
+            className="absolute top-6 right-6 text-white text-3xl hover:text-accent1 transition"
+            onClick={() => setSelectedImage(null)}
+          >
+            <FaTimes />
+          </button>
+
+          {/* IMAGE */}
+          <img
+            src={selectedImage}
+            alt="Internship Certificate Full View"
+            className="max-w-full max-h-[90vh] rounded-lg shadow-xl"
+            onClick={(e) => e.stopPropagation()}
+          />
+        </div>
+      )}
     </section>
   );
 }
