@@ -70,10 +70,10 @@ export default function Footer() {
             </a>
           </div>
 
-          <p className="text-sm leading-relaxed">
+          <p className="text-sm text-cyan-300 leading-relaxed">
             Website created by{" "}
             <a
-              href="https://inspireloop.tech"
+              href="https://inspireloop.onrender.com"
               target="_blank"
               rel="noreferrer"
               className="text-accent1 font-semibold hover:underline"
