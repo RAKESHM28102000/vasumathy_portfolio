@@ -1,12 +1,18 @@
 import { Typewriter } from "react-simple-typewriter";
 import Beams from "../components/Beams";
+import Skills from "./Skills";
+import Work from "./Work";
+import About from "./About";
+import Contact from "./Contact"
+
 
 export default function Home() {
   return (
+  <>
     <section className="relative pt-24 min-h-screen flex items-center justify-center overflow-hidden">
 
       {/* BACKGROUND */}
-      <div className="absolute inset-0 w-full h-full min-h-[600px] md:min-h-[700px] lg:min-h-[800px] z-0">
+      <div className="absolute inset-0 w-full h-full min-h-150 md:min-h-175 lg:min-h-200 z-0">
         <Beams
           beamWidth={2}
           beamHeight={15}
@@ -109,5 +115,10 @@ export default function Home() {
         </div>
       </div>
     </section>
+    <About/>
+    <Skills/>
+    <Work/>
+    <Contact/>
+    </>
   );
 }

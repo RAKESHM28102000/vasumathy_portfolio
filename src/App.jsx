@@ -24,7 +24,7 @@ const App = () => {
       <Navbar />
 
       {/* Page Content */}
-      <main className="pt-24 flex-grow">
+      <main className="pt-24 grow overflow-hidden">
         <Routes>
           {/* Home Route */}
           <Route path="/" element={<Home />} />
